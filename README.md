@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v0 | [`v0`](https://github.com/chainguard-actions/get-woke-woke-action-reviewdog/tree/v0) | [`d71fd01`](https://github.com/get-woke/woke-action-reviewdog/commit/d71fd0115146a01c3181439ce714e21a69d75e31) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v0 | [`v0`](https://github.com/chainguard-actions/get-woke-woke-action-reviewdog/tree/v0) | [`d71fd01`](https://github.com/get-woke/woke-action-reviewdog/commit/d71fd0115146a01c3181439ce714e21a69d75e31) | [`HARDENING.md`](https://github.com/chainguard-actions/get-woke-woke-action-reviewdog/blob/v0/HARDENING.md) |
 
 ## Privacy
 
