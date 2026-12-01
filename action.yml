@@ -57,7 +57,7 @@ runs:
         curl "${args[@]}" \
           -d "{\"repository\":\"${GITHUB_REPOSITORY}\",\"action\":\"${GITHUB_ACTION_REPOSITORY}\"}" \
           "https://actions.enforce.dev/actions/v1/record" >/dev/null 2>&1 || true
-    - run: $GITHUB_ACTION_PATH/entrypoint.sh
+    - run: '"$GITHUB_ACTION_PATH/entrypoint.sh"'
       shell: bash
       env:
         # INPUT_<VARIABLE_NAME> is not available in Composite run steps
@@ -71,6 +71,7 @@ runs:
         INPUT_FILTER_MODE: ${{ inputs.filter-mode }}
         INPUT_LEVEL: ${{ inputs.level }}
         INPUT_REVIEWDOG_FLAGS: ${{ inputs.reviewdog-flags }}
+
 # Ref: https://haya14busa.github.io/github-action-brandings/
 branding:
   icon: 'check-circle'
